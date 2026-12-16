@@ -1,48 +1,8 @@
-# cnn-clone-vue
-
-This template should help get you started developing with Vue 3 in Vite.
-
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+<img width="1098" height="699" alt="Screenshot 2026-12-16 at 23 15 44" src="https://github.com/user-attachments/assets/0de97f26-8885-40cc-a48c-84f7e2787121" />
+<img width="1050" height="719" alt="Screenshot 2026-12-16 at 23 07 42" src="https://github.com/user-attachments/assets/3fac9b0e-1b5e-46f7-aa9e-6f7a3ca3f6cd" />
+<img width="1088" height="707" alt="Screenshot 2026-12-16 at 23 07 29" src="https://github.com/user-attachments/assets/b673b70d-5468-4da8-bfa0-89e36d734bf9" />
+<img width="1103" height="708" alt="Screenshot 2026-12-16 at 23 07 17" src="https://github.com/user-attachments/assets/a185db54-2b4f-4823-8ea2-358dc71998f0" />
+<img width="1110" height="702" alt="Screenshot 2026-12-16 at 23 07 07" src="https://github.com/user-attachments/assets/41c9650b-9db7-4015-ac93-bebf414355f7" />
+<img width="1134" height="708" alt="Screenshot 2026-12-16 at 23 06 57" src="https://github.com/user-attachments/assets/893469b9-9354-4f7c-99ae-513d718db238" />
+<img width="1260" height="704" alt="Screenshot 2026-12-16 at 23 06 41" src="https://github.com/user-attachments/assets/abf65a3b-94a3-4dea-b950-13055d5cd22e" />
+<img width="1372" height="710" alt="Screenshot 2026-12-16 at 23 06 08" src="https://github.com/user-attachments/assets/7a71e703-ab88-4c6a-91d2-11871798628a" />
